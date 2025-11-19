@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEDx Sabon Gari - Bridging the Gap</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <span class="logo-tedx">TEDx</span>
+                    <span class="logo-text">Sabon Gari</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="nav-menu">
+                        <a href="index.html" class="mobile-nav-link">Home</a>
+                        <a href="about.html" class="mobile-nav-link">About</a>
+                        <a href="speakers.html" class="mobile-nav-link">Speakers</a>
+                        <a href="#contact" class="mobile-nav-link">Contact</a>
+                        <button class="btn btn-primary w-full">Get Tickets</button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html" class="mobile-nav-link">Home</a>
+                <a href="about.html" class="mobile-nav-link">About</a>
+                <a href="speakers.html" class="mobile-nav-link">Speakers</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+                <button class="btn btn-primary w-full">Get Updates</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="palace.jpeg" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                        <span class="text-red"></span> <br>
+                    <span class="text-red">BRIDG</span><span class="text-light">ING</span><br> 
+                    <span class="text-light">THE</span><span class="text-red">GAP</span>
+                </h1>
+                <p class="hero-description">
+                    Join us for an unforgettable experience where changemakers, thinkers, and dreamers share bold ideas that inspire action and drive community impact.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-outline">Learn More</button>
+                    <button class="btn btn-primary">Get Tickets</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+                <!-- Arewa Pattern Decoration -->
+                <div class="arewa-pattern-container">
+                    <svg viewBox="0 0 300 300" class="arewa-pattern">
+                        <defs>
+                            <pattern id="arewa-pattern" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+                                <circle cx="30" cy="30" r="20" fill="none" stroke="#E63946" stroke-width="2"/>
+                                <path d="M 30 10 L 50 30 L 30 50 L 10 30 Z" fill="none" stroke="#E63946" stroke-width="1.5"/>
+                            </pattern>
+                        </defs>
+                        <rect width="300" height="300" fill="url(#arewa-pattern)"/>
+                    </svg>
+                    <div class="date-display">
+                        <div class="date-number">14</div>
+                        <p class="date-text">FEB 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tickets Section -->
+    <section class="tickets" id="tickets">
+        <div class="container">
+            <div class="section-header">
+                <div class="header-line"></div>
+                <h2>Get Your Ticket</h2>
+            </div>
+            <p class="section-subtitle">Choose your ticket tier and join us for an unforgettable experience of ideas worth spreading.</p>
+
+            <!-- Ticket Cards -->
+            <div class="tickets-grid">
+                <!-- Early Bird -->
+                <div class="ticket-card" data-ticket="early-bird">
+                    <div class="ticket-content">
+                        <h3 class="ticket-name">Early Bird</h3>
+                        <p class="ticket-description">Limited early access</p>
+                        <div class="ticket-price">
+                            <span class="price">₦5,000</span>
+                            <span class="original-price">₦8,000</span>
+                        </div>
+                        <ul class="ticket-features">
+                            <li><span class="checkmark">✓</span> General admission</li>
+                            <li><span class="checkmark">✓</span> Lunch & refreshments</li>
+                            <li><span class="checkmark">✓</span> Networking session</li>
+                            <li><span class="checkmark">✓</span> Event materials</li>
+                        </ul>
+                        <button class="btn btn-primary w-full ticket-select-btn">Select Ticket</button>
+                    </div>
+                </div>
+
+                <!-- Standard (Featured) -->
+                <div class="ticket-card featured" data-ticket="standard">
+                    <div class="featured-badge">MOST POPULAR</div>
+                    <div class="ticket-content">
+                        <h3 class="ticket-name">Standard</h3>
+                        <p class="ticket-description">Full event access</p>
+                        <div class="ticket-price">
+                            <span class="price">₦8,000</span>
+                        </div>
+                        <ul class="ticket-features">
+                            <li><span class="checkmark">✓</span> General admission</li>
+                            <li><span class="checkmark">✓</span> Lunch & refreshments</li>
+                            <li><span class="checkmark">✓</span> Networking session</li>
+                            <li><span class="checkmark">✓</span> Event materials</li>
+                            <li><span class="checkmark">✓</span> Certificate</li>
+                        </ul>
+                        <button class="btn btn-light w-full ticket-select-btn">Select Ticket</button>
+                    </div>
+                </div>
+
+                <!-- VIP -->
+                <div class="ticket-card" data-ticket="vip">
+                    <div class="ticket-content">
+                        <h3 class="ticket-name">VIP</h3>
+                        <p class="ticket-description">Premium experience</p>
+                        <div class="ticket-price">
+                            <span class="price">₦15,000</span>
+                        </div>
+                        <ul class="ticket-features">
+                            <li><span class="checkmark">✓</span> VIP seating</li>
+                            <li><span class="checkmark">✓</span> Premium lunch</li>
+                            <li><span class="checkmark">✓</span> Exclusive networking</li>
+                            <li><span class="checkmark">✓</span> Event materials</li>
+                            <li><span class="checkmark">✓</span> Certificate</li>
+                            <li><span class="checkmark">✓</span> Meet & greet with speakers</li>
+                        </ul>
+                        <button class="btn btn-primary w-full ticket-select-btn">Select Ticket</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Checkout Section -->
+            <div class="checkout-section" id="checkoutSection" style="display: none;">
+                <h3>Complete Your Purchase</h3>
+                <form class="checkout-form" id="checkoutForm">
+                    <div class="form-row">
+                        <input type="text" placeholder="First Name" required>
+                        <input type="text" placeholder="Last Name" required>
+                    </div>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                    <button type="submit" class="btn btn-primary w-full">Proceed to Payment</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section class="highlights" id="events">
+        <div class="container">
+            <h2 class="highlights-title">
+                2024 Conference Highlights:<br>
+                <span class="text-red">"Crushing the Obstacles"</span>
+            </h2>
+
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-image">
+                        <img src="/placeholder.svg?height=256&width=400" alt="Inspiring Talks">
+                    </div>
+                    <h3>Inspiring Talks</h3>
+                    <p>Visionary speakers share their unique perspectives on overcoming obstacles and creating change.</p>
+                    <a href="#" class="highlight-link">Watch Talks →</a>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="highlight-image">
+                        <img src="/placeholder.svg?height=256&width=400" alt="Community Impact">
+                    </div>
+                    <h3>Community Impact</h3>
+                    <p>Hundreds of attendees gathered to share ideas and create meaningful connections.</p>
+                    <a href="#" class="highlight-link">View Gallery →</a>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="highlight-image">
+                        <img src="/placeholder.svg?height=256&width=400" alt="Cultural Highlights">
+                    </div>
+                    <h3>Cultural Highlights</h3>
+                    <p>Celebrating local heritage through art, music, and storytelling that resonates with our community.</p>
+                    <a href="#" class="highlight-link">Explore More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Attendees</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">1</div>
+                    <div class="stat-label">Speakers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5,000+</div>
+                    <div class="stat-label">Views of our talks</div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Call to Action -->
+    <section class="content-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Interested in Speaking?</h2>
+                <p>We're always looking for inspiring voices to share their ideas with our community.</p>
+                <button class="btn btn-primary">Apply to Speak</button>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-tedx">TEDx</span>
+                        <span class="logo-text">Sabon Gari</span>
+                    </div>
+                    <p class="footer-description">Building a community of storytellers and shifting the narrative.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#speakers">Speakers</a></li>
+                        <li><a href="#events">Events</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#partners">Partners</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#privacy">Privacy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:info@tedxsabongari.com">info@tedxsabongari.com</a></li>
+                        <li>Sabon Gari, Nigeria</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 TEDx Sabon Gari. All rights reserved. | Independently organized TED event</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
