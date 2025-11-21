@@ -5,6 +5,209 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Speakers - TEDx Sabon Gari</title>
     <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* --- Global Color Variables for Consistency --- */
+:root {
+    /* Define color variables for consistency */
+    --color-primary: #E62B1F; /* Red accent */
+    --color-secondary: #000000; /* Black */
+    --color-background: #FFFFFF; /* Main background White */
+    --color-text-light: #F8F8F8; /* Near-white */
+    --color-light-gray: #F4F4F4; /* Subtle gray for alternating sections */
+    --color-text-dark: #333333; /* Dark gray for standard body text */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--color-background); /* Ensures default background is White */
+    color: var(--color-text-dark); /* Default text is Dark Gray/Black */
+    margin: 0;
+    padding: 0;
+}
+
+
+/* --- Shared Section Styling --- */
+
+/* Default content sections (Featured Speaker, CTA) use White background */
+.content-section {
+    padding: 60px 0;
+    background-color: var(--color-background); 
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-header h2 {
+    color: var(--color-secondary);
+    font-size: 2em;
+    margin: 0;
+}
+
+.header-line {
+    width: 50px;
+    height: 3px;
+    background-color: var(--color-primary); /* Red accent line */
+    margin: 0 auto 10px;
+}
+
+/* --- Page Header (Light Gray Section 1) --- */
+.page-header {
+    background-color: var(--color-light-gray); /* Light gray header background */
+    padding: 80px 0 40px;
+    text-align: center;
+    color: var(--color-secondary);
+}
+
+/* --- Featured Speaker (White Section 2) --- */
+.featured-speaker {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+    /* This section is on the white background */
+}
+
+.featured-speaker .speaker-image {
+    flex: 0 0 300px;
+    max-width: 100%;
+}
+
+.featured-speaker .speaker-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.featured-speaker .speaker-info {
+    flex: 1 1 500px;
+}
+
+.featured-speaker h3 {
+    color: var(--color-primary); /* Speaker name in Red */
+    font-size: 2em;
+    margin-top: 0;
+}
+
+.speaker-title {
+    color: var(--color-secondary);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Topic Tags Styling */
+.topic-tags, .speaker-card-topics {
+    margin-top: 15px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: var(--color-primary); /* Red background for tags */
+    color: var(--color-background); /* White text on tags */
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: bold;
+    margin: 5px 5px 0 0;
+}
+
+/* --- All Speakers (Light Gray Section 3 - Brighter alternative to dark-bg) --- */
+.content-section.dark-bg {
+    /* CHANGED from dark to light gray to brighten the page */
+    background-color: var(--color-light-gray);
+    color: var(--color-secondary); /* Ensure text is dark on the light background */
+}
+
+.content-section.dark-bg h2 {
+    color: var(--color-secondary); /* Ensure heading is dark */
+}
+
+.speakers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.speaker-card {
+    text-align: center;
+    background-color: var(--color-background); /* White card on light gray section */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* Subtle shadow for depth */
+}
+
+.speaker-card-image img {
+    width: 100%;
+    max-width: 150px;
+    height: 150px; /* Fixed height for uniform appearance */
+    border-radius: 50%; /* Circular image */
+    margin-bottom: 15px;
+    object-fit: cover;
+    border: 3px solid var(--color-primary); /* Red border accent */
+}
+
+.speaker-card h3 {
+    color: var(--color-primary); /* Speaker name in Red */
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.speaker-card-title {
+    font-weight: 600;
+    color: var(--color-text-dark);
+    margin-bottom: 10px;
+}
+
+/* --- Call to Action (White Section 4) --- */
+.cta-box {
+    text-align: center;
+    padding: 50px;
+    background-color: var(--color-background); /* White box */
+    border: 2px solid var(--color-light-gray); /* Subtle border */
+    border-radius: 8px;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.cta-box h2 {
+    color: var(--color-secondary);
+    margin-top: 0;
+}
+
+/* --- Buttons --- */
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #D3251E;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .featured-speaker {
+        flex-direction: column;
+        text-align: center;
+    }
+    .featured-speaker .speaker-image {
+        flex: 1 1 100%;
+    }
+}
+    </style>
 </head>
 <body>
     <!-- Header/Navigation -->
@@ -51,7 +254,7 @@
     <section class="page-header" style="margin-top: 60px;">
         <div class="container">
             <h1>Our Speakers</h1>
-            <p>Meet the visionary thinkers and changemakers sharing their ideas</p>
+            <p style="color: white;">Meet the visionary thinkers and changemakers sharing their ideas</p>
         </div>
     </section>
 
